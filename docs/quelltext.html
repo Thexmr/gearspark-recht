@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quelltext von FFmpeg und x264 — Gearspark</title>
+<meta name="description" content="Quelltext von FFmpeg und x264 der App GEARSPARK.">
+<style>
+:root{--grund:#0b0e18;--karte:#141827;--text:#eceaf4;--matt:#9a9ab4;--lila:#9858ff;--rand:rgba(255,255,255,.09)}
+*{box-sizing:border-box}
+body{margin:0;padding:0;background:var(--grund);color:var(--text);
+  font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{padding:38px 20px 30px;text-align:center;border-bottom:1px solid var(--rand)}
+header h1{margin:0 0 6px;font-size:26px;letter-spacing:.01em}
+header p{margin:0;color:var(--matt);font-size:14px}
+nav{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:18px 20px 0}
+nav a{padding:8px 14px;border:1px solid var(--rand);border-radius:9px;
+  color:var(--text);text-decoration:none;font-size:13px;font-weight:600}
+nav a:hover{border-color:var(--lila)}
+nav a[aria-current]{background:var(--lila);border-color:var(--lila);color:#fff}
+main{max-width:760px;margin:0 auto;padding:26px 20px 70px}
+article{background:var(--karte);border:1px solid var(--rand);border-radius:14px;padding:26px 24px}
+article h2{margin:0 0 4px;font-size:20px}
+.stand{margin:0 0 20px;color:var(--matt);font-size:13px}
+p{margin:0 0 14px}
+strong{color:#fff}
+.warnung{border-color:rgba(255,180,60,.35);background:rgba(255,170,40,.07)}
+.warnung h2{color:#ffd37a}
+footer{max-width:760px;margin:0 auto;padding:0 20px 50px;color:var(--matt);font-size:12px;line-height:1.7}
+footer a{color:var(--lila)}
+@media (prefers-color-scheme:light){
+  :root{--grund:#f6f6fa;--karte:#fff;--text:#16161d;--matt:#5c5c72;--rand:rgba(0,0,0,.10)}
+  strong{color:#000}
+}
+</style>
+</head><body>
+<header><h1>Gearspark</h1><p>Videoeffekte für Aufnahmen von Kampfkreiseln</p></header>
+<nav>
+  <a href="./" >Übersicht</a>
+  <a href="./datenschutz.html" >Datenschutz</a>
+  <a href="./nutzungsbedingungen.html" >Nutzungsbedingungen</a>
+  <a href="./warnhinweis.html" >Warnhinweis</a>
+  <a href="./konto-loeschen.html" >Konto löschen</a>
+  <a href="./impressum.html" >Impressum</a>
+</nav>
+<main><article><h2>Quelltext von FFmpeg und x264</h2>
+    <p>Die Android-Fassung von Gearspark enthält die eigenständigen Programme FFmpeg und ffprobe (FFmpeg 7.1) mit der Bibliothek x264. Sie stehen unter der GNU General Public License, Version 3 oder später. Hier findest du ihren vollständigen Quelltext in genau der Fassung, die in der App steckt, und die Anleitung, mit der wir sie gebaut haben.</p>
+<p><strong>Download</strong><br>Alle Dateien liegen hier: https://github.com/Thexmr/gearspark-recht/releases/tag/gpl-quelltext-1<br>· ffmpeg-7.1.tar.xz — der unveränderte Quelltext von FFmpeg 7.1 (mit Signatur ffmpeg-7.1.tar.xz.asc des FFmpeg-Projekts)<br>· x264-b35605ace3ddf7c1a5d67a2eb553f034aef41d55.tar.gz — der unveränderte Quelltext von x264, Stand b35605a (Zweig „stable“)<br>· gearspark-ffmpeg-bauen.sh — das Skript, mit dem wir beide für Android (arm64-v8a, API 26) übersetzen, mit allen Einstellungen</p>
+<p>Wir haben am Quelltext selbst nichts verändert.</p>
+<p><strong>Deine Rechte</strong><br>Du darfst diese Programme nach den Bedingungen der GPL verwenden, untersuchen, verändern und weitergeben. Den Lizenztext findest du in der App unter Einstellungen → Open-Source-Lizenzen und unter gnu.org/licenses/gpl-3.0.html. Die Programme kommen ohne jede Gewährleistung, soweit das Gesetz das zulässt.</p>
+<p><strong>Auf Anfrage</strong><br>Wenn du den Quelltext lieber auf anderem Weg haben möchtest, schreib an greyvell.business@gmail.com. Wir schicken ihn dir zu, mindestens drei Jahre lang ab der letzten Verteilung dieser Fassung der App, höchstens gegen Erstattung der Kosten für den Datenträger.</p></article></main>
+<footer>
+  <p>Gearspark · Fassung der Rechtstexte 4 · <a href="./impressum.html">Impressum</a> · <a href="./quelltext.html">Quelltext FFmpeg/x264</a></p>
+  <p>Gearspark ist ein eigenständiges Werkzeug und steht mit keinem Hersteller
+     von Spielzeugkreiseln in Verbindung.</p>
+</footer>
+</body></html>

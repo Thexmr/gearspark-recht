@@ -15,7 +15,7 @@
 import { writeFileSync, mkdirSync, readFileSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { WARNUNG_EPILEPSIE, DATENSCHUTZ, AGB, IMPRESSUM, RECHT_FASSUNG } from "../../frontend/src/recht.js";
+import { WARNUNG_EPILEPSIE, DATENSCHUTZ, AGB, IMPRESSUM, RECHT_FASSUNG, KONTO_LOESCHEN, QUELLTEXT } from "../../frontend/src/recht.js";
 
 const hier = dirname(fileURLToPath(import.meta.url));
 const ziel = join(hier, "..", "docs");
@@ -77,11 +77,12 @@ const seite = (titel, inhalt, aktiv) => `<!doctype html>
   <a href="./datenschutz.html" ${aktiv === "datenschutz" ? 'aria-current="page"' : ""}>Datenschutz</a>
   <a href="./nutzungsbedingungen.html" ${aktiv === "agb" ? 'aria-current="page"' : ""}>Nutzungsbedingungen</a>
   <a href="./warnhinweis.html" ${aktiv === "warnung" ? 'aria-current="page"' : ""}>Warnhinweis</a>
+  <a href="./konto-loeschen.html" ${aktiv === "konto-loeschen" ? 'aria-current="page"' : ""}>Konto löschen</a>
   ${impressum ? `<a href="./impressum.html" ${aktiv === "impressum" ? 'aria-current="page"' : ""}>Impressum</a>` : ""}
 </nav>
 <main>${inhalt}</main>
 <footer>
-  <p>Gearspark · Fassung der Rechtstexte ${RECHT_FASSUNG}${impressum ? ` · <a href="./impressum.html">Impressum</a>` : ""}</p>
+  <p>Gearspark · Fassung der Rechtstexte ${RECHT_FASSUNG}${impressum ? ` · <a href="./impressum.html">Impressum</a>` : ""} · <a href="./quelltext.html">Quelltext FFmpeg/x264</a></p>
   <p>Gearspark ist ein eigenständiges Werkzeug und steht mit keinem Hersteller
      von Spielzeugkreiseln in Verbindung.</p>
 </footer>
@@ -155,6 +156,20 @@ dateien["impressum.html"] = seite(
     <p class="stand">Angaben gemäß § 5 DDG</p>
     ${absaetze(IMPRESSUM.text)}</article>`,
   "impressum",
+);
+
+dateien["konto-loeschen.html"] = seite(
+  KONTO_LOESCHEN.titel,
+  `<article><h2>${KONTO_LOESCHEN.titel}</h2>
+    ${absaetze(KONTO_LOESCHEN.text)}</article>`,
+  "konto-loeschen",
+);
+
+dateien["quelltext.html"] = seite(
+  QUELLTEXT.titel,
+  `<article><h2>${QUELLTEXT.titel}</h2>
+    ${absaetze(QUELLTEXT.text)}</article>`,
+  "quelltext",
 );
 
 for (const [name, inhalt] of Object.entries(dateien)) {
